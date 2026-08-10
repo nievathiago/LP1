@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF.8"?>
+<catalogo version="2.2" fecha="10 de agosto 2026" empresa="TurismoYa S.A">
+        <destino id="TY_1">
+            <nombre> 
+                Paquete 7 Dias en Tókio
+                </nombre>
+            <pais>
+                japon
+                </pais>
+            <precio moneda="USD">
+                1005
+                </precio>
+            <duracion en="dias">
+                7
+                </duracion>
+            <descripcion lang="ES">
+                7 Dias todo pago en Tokio, Japón. 
+                </descripcion>
+            </destino>
+        <destino id="TY_2">
+            <nombre> 
+                Paquete 5 Dias en Seoul
+                </nombre>
+            <pais>
+                corea del sur
+                </pais>
+            <precio moneda="USD">
+                950
+                </precio>
+            <duracion en="dias">
+                5
+                </duracion>
+            <descripcion lang="ES">
+                5 Dias todo pago en Seoul, Corea Del Sur. 
+                </descripcion>
+            </destino>
+        <destino id="TY_3">
+            <nombre variant="express"> 
+               Express Trip: China
+                </nombre>
+            <pais>
+                china
+                </pais>
+            <precio moneda="USD">
+                550
+                </precio>
+            <duracion en="dias">
+                3
+                </duracion>
+            <descripcion lang="ES">
+                3 Dias todo pago + guia turistico en China. 
+                </descripcion>
+            </destino>
+    </catalogo>

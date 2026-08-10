@@ -1,0 +1,12 @@
+{
+    "id": "YMH",
+    "nombre": 
+        "Yamaha DX7",
+    "perecio": {
+        "valor": 1399.99,
+        "moneda": "USD"
+    },
+    "stock": 42,
+
+    "disponible": true
+}
